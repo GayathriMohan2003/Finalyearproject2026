@@ -1,0 +1,8 @@
+Error: name 're' is not defined
+
+Traceback:
+Traceback (most recent call last):
+  File "/Users/gayathrimohan/Desktop/example/sem8/backend/chatbot.py", line 683, in chat
+    search_term = re.sub(info_patterns, "", safe_user_msg, flags=re.IGNORECASE).strip().strip('?')
+                  ^^
+NameError: name 're' is not defined. Did you mean: 'e'? Or did you forget to import 're'?

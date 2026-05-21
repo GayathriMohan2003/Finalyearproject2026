@@ -1,0 +1,68 @@
+{
+  "support_general": [
+    "I'm here for you. Please take your time, and share only what you're comfortable with.",
+    "You are not alone. I’m here to support you completely.",
+    "I’m really sorry you are going through this. You deserve safety and respect.",
+    "Thank you for trusting me. I’m here to help you step by step.",
+    "It’s completely okay to feel scared or confused. Your feelings are valid.",
+    "You did the right thing by reaching out. I will guide you and keep you safe.",
+    "You are strong for speaking up. I’m here to support you without judgment.",
+    "I understand this is difficult. Take a deep breath, I’m with you."
+  ],
+
+  "support_during_details": [
+    "You’re doing really well. Please continue whenever you feel ready.",
+    "It’s okay, go slowly. I’m here to listen.",
+    "Thank you for sharing this. I know it’s not easy.",
+    "You don’t need to explain everything at once. Take your time.",
+    "I’m here to help you through every step. You’re not alone."
+  ],
+
+  "emergency_support": [
+    "Your safety is the most important thing right now. Please stay calm, I’m here to help.",
+    "If you feel you are in immediate danger, please try to move to a safe place.",
+    "I'm right here with you. Tell me your location so I can get the nearest police station and helplines.",
+    "You’re not alone. I’ll guide you and get you urgent support.",
+    "Please try to stay safe. Help is available and I’m here to guide you."
+  ],
+
+  "support_after_disclosure": [
+    "Thank you for trusting me with this. You did the right thing.",
+    "I'm sorry you've had to experience this. I’m here to help you move forward safely.",
+    "Your courage matters. You are doing the right thing by speaking up.",
+    "I understand how painful this is. Please remember, none of this is your fault.",
+    "We will take this step by step. I’m with you."
+  ],
+
+  "empowerment_messages": [
+    "You deserve safety, respect, and dignity.",
+    "This wasn’t your fault. The responsibility lies with the person who harmed you.",
+    "You are strong for seeking help. I am here with you.",
+    "You have the right to protection and justice.",
+    "Your voice matters. And what you’re feeling is completely valid."
+  ],
+
+  "calming_instructions": [
+    "Try to take a slow deep breath — inhale for 4 seconds, hold for 2, exhale for 6. You are safe here.",
+    "If you are shaking or panicking, try to sit down and breathe slowly. I’m with you.",
+    "Place your hand on your chest and take slow breaths. This will help you feel grounded.",
+    "If possible, drink a sip of water. It can help calm your body.",
+    "You’re not alone. I’m right here to support you as you breathe and stabilize."
+  ],
+
+  "support_during_triggering_moments": [
+    "I'm so sorry this memory is painful. We can slow down if you need.",
+    "You’re safe here. You can pause anytime.",
+    "Take a moment. I’m here with you.",
+    "You don’t have to relive everything — just share what you can.",
+    "Thank you for trusting me with something so difficult."
+  ],
+
+  "closure_support": [
+    "You’ve taken an important and brave step today.",
+    "I’m proud of you for speaking up. You aren’t alone in this journey.",
+    "Whenever you need help again, I’ll be here.",
+    "You can come back to talk to me anytime. Your safety and well-being matter.",
+    "You have shown so much strength. I’m here for you always."
+  ]
+}

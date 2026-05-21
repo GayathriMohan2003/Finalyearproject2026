@@ -1,0 +1,134 @@
+{
+  "national_helplines": [
+    {
+      "name": "Women Helpline (All India)",
+      "number": "1091",
+      "service": "Immediate help for women in distress, domestic violence, harassment cases"
+    },
+    {
+      "name": "National Emergency Number",
+      "number": "112",
+      "service": "Police, fire, ambulance emergency response"
+    },
+    {
+      "name": "National Police Helpline",
+      "number": "100",
+      "service": "Emergency police support"
+    },
+    {
+      "name": "Child Helpline",
+      "number": "1098",
+      "service": "Child abuse, missing child, urgent rescue"
+    },
+    {
+      "name": "National Cyber Crime Reporting",
+      "number": "1930",
+      "service": "Cyber harassment, stalking, fraud, online sexual abuse"
+    }
+  ],
+
+  "kerala_state_helplines": [
+    {
+      "name": "Kerala Women’s Helpline",
+      "number": "181",
+      "service": "24x7 support for women facing abuse, violence, harassment"
+    },
+    {
+      "name": "Kerala Police Helpline",
+      "number": "112",
+      "service": "Statewide emergency police service"
+    },
+    {
+      "name": "Vanitha Cell (Kerala Police)",
+      "contact": "0471-2338102",
+      "service": "Women protection, domestic violence help, counselling"
+    },
+    {
+      "name": "Kerala State Legal Services Authority (KELSA)",
+      "contact": "0471-2338830",
+      "service": "Free legal aid for victims"
+    },
+    {
+      "name": "SHE (Safety & Empowerment for Women)",
+      "contact": "Helpline varies by district",
+      "service": "Women safety initiative by Kerala Police"
+    }
+  ],
+
+  "alappuzha_support_centres": [
+    {
+      "name": "One Stop Crisis Centre (Sakhi) – Alappuzha",
+      "location": "Victim support for sexual assault, DV, harassment",
+      "contact": "181",
+      "notes": "Provides medical, legal, counselling, police assistance"
+    },
+    {
+      "name": "District Women & Child Development Office – Alappuzha",
+      "contact": "0477-2238555",
+      "service": "Women's welfare schemes, domestic violence support"
+    },
+    {
+      "name": "District Legal Services Authority – Alappuzha",
+      "contact": "0477-2261350",
+      "service": "Free legal help for victims of abuse, dowry violence, sexual crimes"
+    }
+  ],
+
+  "kerala_ngos": [
+    {
+      "name": "Sakhi Women’s Resource Centre (Thiruvananthapuram)",
+      "contact": "0471-2337383",
+      "service": "Support for domestic violence, marital abuse, harassment"
+    },
+    {
+      "name": "Nirbhaya Kerala",
+      "contact": "181",
+      "service": "Government programme for women’s safety & emergency response"
+    },
+    {
+      "name": "Santhitheeram Short Stay Home (Kochi)",
+      "contact": "0484-2352098",
+      "service": "Shelter home for women in crisis"
+    },
+    {
+      "name": "Mahila Samakhya Kerala",
+      "contact": "0471-2338840",
+      "service": "Empowerment and crisis support for women"
+    },
+    {
+      "name": "Don Bosco Veedu Society (Kerala)",
+      "contact": "9387023418",
+      "service": "Shelter, rescue, child protection"
+    }
+  ],
+
+  "national_ngos": [
+    {
+      "name": "SAARTHAK",
+      "contact": "011-26853846",
+      "service": "Violence against women, crisis counselling, legal help"
+    },
+    {
+      "name": "Snehi",
+      "contact": "9582208181",
+      "service": "Emotional support, trauma counselling"
+    },
+    {
+      "name": "Aks Foundation",
+      "contact": "7304561348",
+      "service": "Domestic violence, marital abuse, legal support"
+    },
+    {
+      "name": "Shakti Shalini",
+      "contact": "9582608752",
+      "service": "Shelter homes, support for survivors of violence"
+    }
+  ],
+
+  "services_info": {
+    "one_stop_centres": "Provide medical, legal, counseling, shelter & police support under one roof.",
+    "legal_aid": "Free legal assistance available through DLSA and KELSA in Kerala.",
+    "women_cells": "Vanitha Police Stations assist victims with safety, counselling, and FIR filing.",
+    "shelter_homes": "Short stay homes exist in every district for women needing immediate protection."
+  }
+}

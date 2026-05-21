@@ -1,0 +1,4 @@
+{"timestamp": "2026-02-05T15:31:37.063600", "operation": "STORE_SUCCESS", "session_id": "927d9ccd94f8faba", "file_id": "df516b116f13f8151d81a9eab7deb8cb", "success": true, "details": {"category": "image", "size": 1023, "mime_type": "image/jpeg"}}
+{"timestamp": "2026-02-05T15:31:37.099323", "operation": "RETRIEVE_SUCCESS", "session_id": "927d9ccd94f8faba", "file_id": "df516b116f13f8151d81a9eab7deb8cb", "success": true, "details": {"access_count": 1}}
+{"timestamp": "2026-02-05T15:31:37.119561", "operation": "LIST_SUCCESS", "session_id": "927d9ccd94f8faba", "file_id": "N/A", "success": true, "details": {"count": 1}}
+{"timestamp": "2026-02-05T15:31:37.122876", "operation": "DELETE_SUCCESS", "session_id": "927d9ccd94f8faba", "file_id": "df516b116f13f8151d81a9eab7deb8cb", "success": true, "details": {"category": "image"}}

@@ -1,0 +1,330 @@
+{
+  "intents": [
+    {
+      "label": "workplace_harassment",
+      "keywords": ["boss", "office", "manager", "colleague", "workplace", "job", "HR", "company"],
+      "examples": [
+        "My boss keeps touching me at office.",
+        "A colleague is sending me uncomfortable messages.",
+        "I am facing harassment at my workplace.",
+        "My manager threatened to fire me if I don't listen.",
+        "I’m being sexually harassed in my office."
+      ]
+    },
+
+    {
+      "label": "sexual_harassment",
+      "keywords": ["touching", "molested", "sexual", "inappropriate", "body", "kiss", "forced"],
+      "examples": [
+        "A man touched me inappropriately.",
+        "Someone tried to molest me.",
+        "He forced himself on me.",
+        "Someone made sexual comments at me.",
+        "A person tried to kiss me without my consent."
+      ]
+    },
+
+    {
+      "label": "domestic_violence",
+      "keywords": ["husband", "home", "family", "in-laws", "beat", "hit", "slap", "abuse", "marriage"],
+      "examples": [
+        "My husband hits me every day.",
+        "My in-laws torture me mentally.",
+        "I am facing domestic abuse at home.",
+        "My husband verbally abuses me.",
+        "He beats me and threatens me."
+      ]
+    },
+
+    {
+      "label": "dowry_harassment",
+      "keywords": ["dowry", "money", "gold", "in laws", "harassing for money", "demanding"],
+      "examples": [
+        "My in-laws are demanding dowry.",
+        "They keep harassing me for money.",
+        "My husband wants more gold from my parents.",
+        "I am tortured due to dowry issues.",
+        "They threatened me for not giving dowry."
+      ]
+    },
+
+    {
+      "label": "marital_rape",
+      "keywords": ["forced sex", "forcefully", "no consent", "husband forced", "marital"],
+      "examples": [
+        "My husband forces me to have sex without my consent.",
+        "I said no but he still forced himself on me.",
+        "I’m facing sexual violence in my marriage.",
+        "My husband doesn't respect my consent.",
+        "He forces intercourse even when I say no."
+      ]
+    },
+
+    {
+      "label": "cyber_harassment",
+      "keywords": ["instagram", "whatsapp", "facebook", "online", "internet", "social media", "dm", "message"],
+      "examples": [
+        "Someone is sending me vulgar messages on Instagram.",
+        "A person is harassing me online.",
+        "I am being cyber stalked on social media.",
+        "Someone hacked my WhatsApp.",
+        "He keeps messaging me inappropriate content."
+      ]
+    },
+
+    {
+      "label": "stalking",
+      "keywords": ["follow", "watching", "everywhere", "keeps coming", "behind me", "following"],
+      "examples": [
+        "A man keeps following me everywhere.",
+        "Someone is watching me near my house.",
+        "A person keeps coming behind me daily.",
+        "I feel like someone is stalking me.",
+        "He keeps appearing wherever I go."
+      ]
+    },
+
+    {
+      "label": "child_abuse",
+      "keywords": ["child", "kid", "minor", "underage", "school", "teacher"],
+      "examples": [
+        "A teacher touched a child inappropriately.",
+        "Someone is abusing a minor girl.",
+        "A kid is being sexually assaulted.",
+        "I want to report child abuse.",
+        "He showed porn to a child."
+      ]
+    },
+
+    {
+      "label": "emergency_threat",
+      "keywords": ["help", "emergency", "danger", "kill", "threat", "life", "immediately", "now"],
+      "examples": [
+        "He is threatening to kill me right now.",
+        "I need help immediately.",
+        "I’m in danger, please help.",
+        "He came to my house and I feel unsafe.",
+        "I think he is going to harm me."
+      ]
+    },
+
+    {
+      "label": "general_query",
+      "keywords": ["information", "question", "what to do", "want to know", "guidance"],
+      "examples": [
+        "I want information about harassment laws.",
+        "What should I do if someone threatens me?",
+        "What are my rights?",
+        "How to file a complaint?",
+        "I need guidance about legal steps."
+      ]
+    }
+  ],
+
+  "classification_rules": {
+    "priority_order": [
+      "emergency_threat",
+      "child_abuse",
+      "sexual_harassment",
+      "marital_rape",
+      "domestic_violence",
+      "dowry_harassment",
+      "workplace_harassment",
+      "cyber_harassment",
+      "stalking",
+      "general_query"
+    ],
+
+    "multi_intent_handling": "If multiple intents appear, choose the one with the highest priority (emergency > sexual > domestic > cyber).",
+
+    "confidence_rules": {
+      "high_confidence": "If 2 or more keywords match or example similarity > 0.6",
+      "medium_confidence": "If 1 strong keyword appears or similarity 0.3–0.6",
+      "low_confidence": "Ask clarifying question if no strong keywords match."
+    }
+  },
+  
+  "additional_intents": [
+    {
+      "label": "blackmail",
+      "keywords": ["blackmail", "threatening me", "asking money", "extort", "pressure"],
+      "examples": [
+        "He is blackmailing me with my photos.",
+        "Someone is threatening to leak my chats.",
+        "They want money or they will expose me.",
+        "A man is extorting me using fake pictures.",
+        "I'm being forced to pay because of threats."
+      ]
+    },
+
+    {
+      "label": "revenge_porn",
+      "keywords": ["leak", "nude", "private photos", "videos", "posting online", "upload"],
+      "examples": [
+        "He threatened to leak my photos.",
+        "Someone posted my private videos online.",
+        "My ex is spreading my nude pictures.",
+        "He said he will upload my private photos.",
+        "My images are circulating without consent."
+      ]
+    },
+
+    {
+      "label": "breakup_violence",
+      "keywords": ["ex", "breakup", "former partner", "my boyfriend", "my ex"],
+      "examples": [
+        "My ex is threatening me after breakup.",
+        "He keeps harassing me because I ended the relationship.",
+        "My ex-boyfriend won't leave me alone.",
+        "My ex is stalking me.",
+        "He said he will hurt me after breakup."
+      ]
+    },
+
+    {
+      "label": "forced_marriage",
+      "keywords": ["force marriage", "family forcing", "marry", "forced wedding"],
+      "examples": [
+        "My family is forcing me to marry someone.",
+        "I’m being pressured into marriage.",
+        "They arranged a marriage without my consent.",
+        "I don't want to marry him but they force me.",
+        "My parents fixed my marriage forcefully."
+      ]
+    },
+
+    {
+      "label": "honour_threats",
+      "keywords": ["honour", "family reputation", "kill", "threaten for honor"],
+      "examples": [
+        "My family said they will kill me for honour.",
+        "They say I’m damaging the family reputation.",
+        "I’m threatened because I choose my partner.",
+        "My relatives want to punish me over honour issues.",
+        "They said I will be harmed for dishonoring the family."
+      ]
+    },
+
+    {
+      "label": "public_space_harassment",
+      "keywords": ["bus", "train", "public place", "street", "road", "market"],
+      "examples": [
+        "A man touched me in the bus.",
+        "Someone harassed me on the road.",
+        "I was catcalled at the market.",
+        "In the train a man behaved badly.",
+        "Someone followed me from the bus stop."
+      ]
+    },
+
+    {
+      "label": "financial_abuse",
+      "keywords": ["money control", "not allowed to work", "take my money", "financial"],
+      "examples": [
+        "My husband controls all my money.",
+        "They don’t allow me to work.",
+        "He takes my salary forcefully.",
+        "I'm financially abused at home.",
+        "They restrict my access to money."
+      ]
+    },
+
+    {
+      "label": "forced_isolation",
+      "keywords": ["locked", "not allowed to go", "isolated", "not allowed outside"],
+      "examples": [
+        "My family locked me inside the house.",
+        "I'm not allowed to talk to anyone.",
+        "They isolate me from everyone.",
+        "He won’t let me go anywhere.",
+        "I’m trapped at home."
+      ]
+    },
+
+    {
+      "label": "elder_abuse",
+      "keywords": ["elder", "old", "senior", "aged"],
+      "examples": [
+        "My elderly mother is being abused.",
+        "Someone is mistreating an old woman.",
+        "A senior citizen is facing violence.",
+        "They harass my aged aunt.",
+        "Elder woman is being mentally abused."
+      ]
+    },
+
+    {
+      "label": "lgbtq_harassment",
+      "keywords": ["lesbian", "trans", "gay", "bisexual", "lgbtq"],
+      "examples": [
+        "I am being harassed because I'm lesbian.",
+        "They bully me for being trans.",
+        "Someone threatened me for my sexuality.",
+        "I face discrimination for being gay.",
+        "I’m being mocked for my identity."
+      ]
+    },
+
+    {
+      "label": "sexual_exploitation",
+      "keywords": ["money for sex", "forced to do", "sexual favours", "exploit"],
+      "examples": [
+        "He forces me to do things for money.",
+        "Someone is asking sexual favours for help.",
+        "I'm being sexually exploited.",
+        "They want sexual acts in return for something.",
+        "He tries to take advantage of me sexually."
+      ]
+    },
+
+    {
+      "label": "human_trafficking",
+      "keywords": ["trafficking", "sold", "taken away", "kidnap", "transport"],
+      "examples": [
+        "They are trying to sell a woman.",
+        "A girl is being trafficked.",
+        "Someone is kidnapping girls for trafficking.",
+        "A woman is being taken to another city forcefully.",
+        "Human trafficking is happening here."
+      ]
+    },
+
+    {
+      "label": "missing_person",
+      "keywords": ["missing", "lost", "can’t find", "not seen"],
+      "examples": [
+        "My sister is missing.",
+        "A woman has disappeared from our area.",
+        "We can't find her since yesterday.",
+        "My daughter is missing.",
+        "A girl has gone missing."
+      ]
+    },
+
+    {
+      "label": "emotional_distress",
+      "keywords": ["crying", "panic", "anxiety", "scared", "fear"],
+      "examples": [
+        "I'm extremely scared and crying.",
+        "I’m panicking right now.",
+        "I don’t feel safe at all.",
+        "I'm very anxious about what happened.",
+        "I feel emotionally disturbed."
+      ]
+    },
+
+    {
+      "label": "suicidal_risk",
+      "keywords": ["end life", "kill myself", "suicide", "nothing to live"],
+      "examples": [
+        "I feel like ending my life.",
+        "I don’t want to live anymore.",
+        "I might harm myself.",
+        "I feel worthless and suicidal.",
+        "I just want to die."
+      ]
+    }
+  ]
+}
+
+

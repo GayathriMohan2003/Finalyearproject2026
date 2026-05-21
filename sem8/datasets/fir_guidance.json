@@ -1,0 +1,136 @@
+{
+  "fir_required_details": [
+    {
+      "field": "incident_date",
+      "question": "When did the incident happen? Please specify the date and approximate time."
+    },
+    {
+      "field": "incident_start_period",
+      "question": "When did the harassment or violence first start?"
+    },
+    {
+      "field": "accused_details",
+      "question": "Who is responsible for this incident? Please mention their relationship or role (e.g., husband, team leader, colleague, in-law)."
+    },
+    {
+      "field": "incident_description",
+      "question": "Can you describe the incident in simple words? Please mention what exactly happened."
+    },
+    {
+      "field": "location",
+      "question": "Where did the incident happen? Home, workplace, public place, or online platform?"
+    },
+    {
+      "field": "evidence",
+      "question": "Do you have any evidence such as messages, videos, photos, call recordings, or witnesses?"
+    },
+    {
+      "field": "threat_level",
+      "question": "Are you currently feeling unsafe or threatened?"
+    },
+    {
+      "field": "witnesses",
+      "question": "Is there anyone who witnessed the incident or knows about it?"
+    },
+    {
+      "field": "previous_incidents",
+      "question": "Has this happened before? If yes, when and how often?"
+    },
+    {
+      "field": "injuries",
+      "question": "Did you suffer any physical injury? If yes, please describe."
+    }
+  ],
+
+  "zero_fir_guide": {
+    "meaning": "Zero FIR allows any police station to file your FIR, even if the incident happened in another jurisdiction.",
+    "when_to_use": [
+      "You are in immediate danger",
+      "You cannot reach the correct police station",
+      "Crime happened in a different city or state",
+      "You need urgent help"
+    ],
+    "important_points": [
+      "Police MUST accept Zero FIR",
+      "Police cannot refuse your complaint",
+      "Zero FIR is later transferred to the correct police station"
+    ]
+  },
+
+  "fir_steps_general": [
+    "Step 1: Go to the nearest police station or file an online complaint.",
+    "Step 2: Tell the duty officer you want to file an FIR.",
+    "Step 3: Provide details of the incident clearly and truthfully.",
+    "Step 4: Submit evidence like screenshots, videos, or photos.",
+    "Step 5: Police will write the FIR and read it aloud to you.",
+    "Step 6: Check FIR details carefully.",
+    "Step 7: Sign the FIR copy.",
+    "Step 8: Collect the stamped FIR copy for your records."
+  ],
+
+  "sample_fir_format": {
+    "heading": "Sample FIR Format",
+    "content": [
+      "To, The Station House Officer, [Police Station Name], [District]",
+      "Subject: FIR for harassment / violence / cybercrime / stalking",
+      "Respected Sir/Madam,",
+      "I, [Your Name], want to file an FIR against [Accused Name/Relation].",
+      "Date and Time of Incident: [Date]",
+      "Place of Incident: [Location]",
+      "Description of Incident: [Details of what happened]",
+      "Evidence: [Screenshots, photos, videos, or other proofs]",
+      "Witnesses: [Any witnesses]",
+      "I request you to kindly register my FIR under the relevant IPC sections.",
+      "Thank you,",
+      "Signature",
+      "Contact Number"
+    ]
+  },
+
+  "fir_sections_mapping": {
+    "workplace_harassment": ["IPC 354A", "IPC 509", "IT Act 67", "POSH Act"],
+    "domestic_violence": ["IPC 498A", "IPC 506", "IPC 323", "DV Act"],
+    "dowry_harassment": ["IPC 498A", "IPC 304B", "IPC 406"],
+    "marital_rape": ["IPC 376B", "IPC 498A", "DV Act"],
+    "sexual_assault": ["IPC 354", "IPC 354A", "IPC 354B", "IPC 376"],
+    "cyber_harassment": ["IPC 354D", "IPC 509", "IT Act 66E", "IT Act 67"],
+    "stalking": ["IPC 354D"],
+    "child_abuse": ["POCSO Section 7 & 8", "POCSO Section 11 & 12"]
+  },
+
+  "fir_evidence_guidance": [
+    "Save screenshots of messages, chats, emails.",
+    "Do not delete any photos or videos sent by the accused.",
+    "Record call logs or threatening voice notes.",
+    "Collect witness statements (if available).",
+    "Save medical reports (in case of injuries).",
+    "Save CCTV footage if incident happened in public places or workplace.",
+    "Keep a diary of dates and times when incidents happened."
+  ],
+
+  "special_case_instructions": {
+    "workplace": [
+      "You can file both an FIR and a POSH complaint.",
+      "Your workplace must have an Internal Committee.",
+      "Employer cannot fire you for complaining."
+    ],
+    "domestic_violence": [
+      "You can request immediate protection order.",
+      "You have the right to stay in your marital home.",
+      "You can ask for medical support and shelter."
+    ],
+    "dowry_cases": [
+      "All dowry harassment should be reported under IPC 498A.",
+      "If death occurs within 7 years of marriage, IPC 304B applies automatically."
+    ],
+    "marital_rape": [
+      "If living separately, IPC 376B applies.",
+      "Otherwise, file under IPC 498A + DV Act + assault sections."
+    ],
+    "cyber_cases": [
+      "Do not delete chat history.",
+      "Note the username, profile link, phone number of the accused.",
+      "Report immediately to cybercrime.gov.in"
+    ]
+  }
+}

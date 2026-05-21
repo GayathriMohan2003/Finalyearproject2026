@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Women Helpline (All India)",
+    "number": "1091",
+    "service": "Immediate help for women in distress, domestic violence, harassment cases"
+  },
+  {
+    "name": "National Emergency Number",
+    "number": "112",
+    "service": "Police, fire, ambulance emergency response"
+  },
+  {
+    "name": "National Police Helpline",
+    "number": "100",
+    "service": "Emergency police support"
+  },
+  {
+    "name": "Child Helpline",
+    "number": "1098",
+    "service": "Child abuse, missing child, urgent rescue"
+  },
+  {
+    "name": "National Cyber Crime Reporting",
+    "number": "1930",
+    "service": "Cyber harassment, stalking, fraud, online sexual abuse"
+  }
+]

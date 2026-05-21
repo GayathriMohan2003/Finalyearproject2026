@@ -1,0 +1,194 @@
+{
+  "police_stations": [
+    {
+      "name": "Alappuzha South Police Station",
+      "area": "Mullakkal / Civil Station area, Alappuzha",
+      "phone_mobile": "",
+      "phone_landline": "0477-2239343",
+      "email": "",
+      "notes": "Municipal area police station",
+      "source": "Kerala Police / District site"
+    },
+    {
+      "name": "Alappuzha North Police Station",
+      "area": "Bazar PO, Alappuzha",
+      "phone_mobile": "9497980298",
+      "phone_landline": "0477-2245541",
+      "email": "cialpynalpy.pol@kerala.gov.in",
+      "notes": "General Police Station",
+      "source": "Kerala Police contacts page"
+    },
+    {
+      "name": "Alappuzha Vanitha (Women) Police Station",
+      "area": "Alappuzha town",
+      "phone_mobile": "9497980312",
+      "phone_landline": "",
+      "email": "",
+      "notes": "Women’s cell / Vanitha PS",
+      "source": "Kerala Police contacts page"
+    },
+    {
+      "name": "Alappuzha Railway Police Station",
+      "area": "Alappuzha Railway Station",
+      "phone_mobile": "9497981117",
+      "phone_landline": "0477-2253823",
+      "email": "",
+      "notes": "Railway Police",
+      "source": "Kerala Police / district site"
+    },
+    {
+      "name": "Punnapra Police Station",
+      "area": "Punnapra, Alappuzha",
+      "phone_mobile": "9497980289",
+      "phone_landline": "0477-2287669",
+      "email": "",
+      "notes": "Covers western side of NH-66 south of Alappuzha town",
+      "source": "Punnapra PS official page"
+    },
+    {
+      "name": "Ambalapuzha Police Station",
+      "area": "Ambalappuzha",
+      "phone_mobile": "9497980265",
+      "phone_landline": "0477-2272022",
+      "email": "siamblpaalpy.pol@kerala.gov.in",
+      "notes": "",
+      "source": "Ambalapuzha PS official page"
+    },
+    {
+      "name": "Kayamkulam Police Station",
+      "area": "Kayamkulam",
+      "phone_mobile": "",
+      "phone_landline": "",
+      "email": "",
+      "notes": "Major town in Alappuzha district (verify contact numbers)",
+      "source": "District police listing"
+    },
+    {
+      "name": "Cherthala Police Station",
+      "area": "Cherthala",
+      "phone_mobile": "",
+      "phone_landline": "",
+      "email": "",
+      "notes": "Taluk-level station (verify contact numbers)",
+      "source": "District police listing"
+    },
+    {
+      "name": "Mararikulam (Mararikkulam) Police Station",
+      "area": "Mararikulam",
+      "phone_mobile": "",
+      "phone_landline": "",
+      "email": "",
+      "notes": "Coastal area station",
+      "source": "District police listing"
+    },
+    {
+      "name": "Mannar Police Station",
+      "area": "Mannar",
+      "phone_mobile": "9497987066",
+      "phone_landline": "",
+      "email": "shomnralp.pol@kerala.gov.in",
+      "notes": "SHO contact listed on district site",
+      "source": "District site law & order officers"
+    },
+    {
+      "name": "Muhamma Police Station",
+      "area": "Muhamma",
+      "phone_mobile": "9497907071",
+      "phone_landline": "0478-2862331",
+      "email": "",
+      "notes": "",
+      "source": "District/PS pages"
+    },
+    {
+      "name": "Kainady Police Station",
+      "area": "Kainady",
+      "phone_mobile": "9497980273",
+      "phone_landline": "0477-2710100",
+      "email": "",
+      "notes": "",
+      "source": "District/PS pages"
+    },
+    {
+      "name": "Trikkunnapuzha Police Station",
+      "area": "Trikkunnapuzha",
+      "phone_mobile": "9497980294",
+      "phone_landline": "0479-2482026",
+      "email": "",
+      "notes": "",
+      "source": "District/PS pages"
+    },
+    {
+      "name": "Mavelikkara Police Station",
+      "area": "Mavelikkara",
+      "phone_mobile": "",
+      "phone_landline": "",
+      "email": "",
+      "notes": "Mavelikkara is in Alappuzha district; verify contacts if needed",
+      "source": "District police listing"
+    },
+    {
+      "name": "Edathua Police Station",
+      "area": "Edathua",
+      "phone_mobile": "",
+      "phone_landline": "0477-2212237",
+      "email": "",
+      "notes": "SHO listed on district site",
+      "source": "District site law & order officers"
+    },
+    {
+      "name": "Vallikunnam Police Station",
+      "area": "Vallikunnam",
+      "phone_mobile": "9497961187",
+      "phone_landline": "0479-2335240",
+      "email": "shovliknmalpy.pol@kerala.gov.in",
+      "notes": "",
+      "source": "District site"
+    },
+    {
+      "name": "Veeyapuram Police Station",
+      "area": "Veeyapuram",
+      "phone_mobile": "",
+      "phone_landline": "",
+      "email": "",
+      "notes": "",
+      "source": "District police listing"
+    },
+    {
+      "name": "Kareelakulangara Police Station",
+      "area": "Kareelakulangara",
+      "phone_mobile": "9497947151",
+      "phone_landline": "0479-2404611",
+      "email": "",
+      "notes": "",
+      "source": "District site"
+    },
+    {
+      "name": "Poochakkal Police Station",
+      "area": "Poochakkal / Poochackal",
+      "phone_mobile": "",
+      "phone_landline": "",
+      "email": "",
+      "notes": "Verify phone numbers via local directory",
+      "source": "Public directories / district site"
+    },
+    {
+      "name": "Kurathikad (Thekkekara) Police Station",
+      "area": "Kurathikad / Thekkekara",
+      "phone_mobile": "",
+      "phone_landline": "",
+      "email": "",
+      "notes": "Local/panchayat level station",
+      "source": "Public directories"
+    }
+  ],
+
+  "general_helplines": {
+    "police_emergency": "100",
+    "national_emergency": "112",
+    "women_helpline": "1091",
+    "child_helpline": "1098",
+    "cyber_crime": "1930"
+  },
+
+  "notes": "This is a starter dataset compiled from Kerala Police and District Alappuzha sources. Landlines/mobiles filled where official pages list them; other entries left blank for verification. For nearest-station functionality add latitude/longitude (geocode via Google Maps)."
+}

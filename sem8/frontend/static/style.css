@@ -1,0 +1,560 @@
+/* ============================================
+   LEGAL AID CHATBOT - PRESTIGE DARK THEME
+   ============================================ */
+
+/* CSS Variables - Premium Palette */
+:root {
+    /* Primary Brand Gradient */
+    --brand-gradient: linear-gradient(135deg, #8B5CF6 0%, #6366F1 100%);
+    --brand-glow: rgba(139, 92, 246, 0.4);
+
+    /* Backgrounds */
+    --bg-dark: #0F111A;
+    --bg-gradient: radial-gradient(circle at 50% 0%, #1a1d2d 0%, #0F111A 100%);
+
+    /* Glassmorphism Surfaces */
+    --glass-panel: rgba(30, 41, 59, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --glass-highlight: rgba(255, 255, 255, 0.03);
+
+    /* Text Colors */
+    --text-primary: #F8FAFC;
+    --text-secondary: #94A3B8;
+    --text-accent: #818CF8;
+
+    /* Functional Colors */
+    --success: #10B981;
+    --error: #EF4444;
+    --warning: #F59E0B;
+
+    /* Spacing & Radius */
+    --radius-l: 24px;
+    --radius-m: 16px;
+    --radius-s: 12px;
+}
+
+/* Base Styles */
+body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: var(--bg-dark);
+    color: var(--text-primary);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+}
+
+/* Vibrant Background Mesh */
+body::before {
+    content: '';
+    position: fixed;
+    top: -20%;
+    left: -10%;
+    width: 60%;
+    height: 60%;
+    background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, transparent 70%);
+    filter: blur(80px);
+    z-index: -1;
+    animation: float 20s ease-in-out infinite;
+}
+
+body::after {
+    content: '';
+    position: fixed;
+    bottom: -10%;
+    right: -10%;
+    width: 60%;
+    height: 60%;
+    background: radial-gradient(circle, rgba(139, 92, 246, 0.15) 0%, transparent 70%);
+    filter: blur(60px);
+    z-index: -1;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translate(0, 0);
+    }
+
+    50% {
+        transform: translate(20px, -20px);
+    }
+}
+
+/* Chat Wrapper */
+.chat-wrapper {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+/* Main Container */
+.container {
+    width: 100%;
+    max-width: 900px;
+    height: 90vh;
+    background: var(--glass-panel);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-l);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+    /* Fixed: Ensure absolute children like SOS button are positioned correctly */
+}
+
+/* Header */
+header {
+    padding: 24px 32px;
+    border-bottom: 1px solid var(--glass-border);
+    background: rgba(15, 17, 26, 0.4);
+    background-clip: padding-box;
+    /* Fix for lint warning */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+    background: var(--brand-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: -0.5px;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 4px;
+}
+
+.logout-link {
+    font-size: 13px;
+    color: var(--text-primary);
+    background: rgba(139, 92, 246, 0.1);
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: 1px solid var(--text-accent);
+    transition: all 0.2s;
+    font-weight: 600;
+}
+
+.logout-link:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text-primary);
+    border-color: var(--text-accent);
+}
+
+.subtitle {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin: 6px 0 0 0;
+}
+
+/* Chat Area */
+#chat {
+    flex: 1;
+    padding: 32px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    scroll-behavior: smooth;
+}
+
+/* Scrollbar styling */
+#chat::-webkit-scrollbar {
+    width: 6px;
+}
+
+#chat::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+#chat::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+}
+
+/* Messages */
+.bot,
+.user {
+    max-width: 80%;
+    padding: 16px 20px;
+    line-height: 1.6;
+    animation: slideIn 0.3s ease-out;
+    position: relative;
+    font-size: 15px;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.bot {
+    align-self: flex-start;
+    background: rgba(30, 41, 59, 0.4);
+    border: 1px solid var(--glass-border);
+    border-radius: 4px var(--radius-m) var(--radius-m) var(--radius-m);
+    color: var(--text-primary);
+}
+
+.bot::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: var(--brand-gradient);
+    border-radius: 3px 0 0 3px;
+}
+
+.user {
+    align-self: flex-end;
+    background: var(--brand-gradient);
+    border-radius: var(--radius-m) var(--radius-m) 4px var(--radius-m);
+    color: white;
+    box-shadow: 0 4px 15px var(--brand-glow);
+    font-weight: 500;
+}
+
+/* Welcome Box */
+.welcome-message {
+    background: linear-gradient(135deg, rgba(30, 41, 59, 0.4) 0%, rgba(15, 17, 26, 0.4) 100%);
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    /* No glowing border needed, gradient is subtle enough */
+}
+
+/* Input Area */
+.input-area {
+    padding: 24px 32px;
+    background: rgba(15, 17, 26, 0.6);
+    border-top: 1px solid var(--glass-border);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+textarea {
+    width: 100%;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-s);
+    padding: 16px;
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    resize: none;
+    transition: all 0.2s ease;
+    outline: none;
+}
+
+textarea:focus {
+    border-color: var(--text-accent);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.send-btn {
+    background: var(--brand-gradient);
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: var(--radius-s);
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s;
+    box-shadow: 0 4px 12px var(--brand-glow);
+}
+
+.send-btn:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.1);
+}
+
+.send-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.image-btn {
+    color: var(--text-secondary);
+    cursor: pointer;
+    font-size: 20px;
+    padding: 8px;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+
+.image-btn:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+}
+
+/* Footer */
+.site-footer {
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-secondary);
+    opacity: 0.6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.reset-btn {
+    background: transparent;
+    border: 1px solid var(--glass-border);
+    color: var(--text-secondary);
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.reset-btn:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+}
+
+/* Rich Content Cards */
+h3 {
+    margin: 24px 0 12px 0;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-accent);
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--glass-border);
+    padding: 16px;
+    margin-bottom: 12px;
+    border-radius: var(--radius-s);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateX(4px);
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.legal-card {
+    border-left: 3px solid var(--warning);
+}
+
+.lawyer-card {
+    border-left: 3px solid var(--text-accent);
+}
+
+.helpline-card {
+    border-left: 3px solid var(--error);
+}
+
+.police-card {
+    border-left: 3px solid #3B82F6;
+}
+
+/* Action Button Style (Phone/Call) */
+.action-btn {
+    display: inline-block;
+    background: rgba(99, 102, 241, 0.15);
+    color: #A5B4FC !important;
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: 1px solid rgba(99, 102, 241, 0.3);
+    font-weight: 500;
+    text-decoration: none !important;
+    /* Remove underline */
+    margin-top: 4px;
+    transition: all 0.2s ease;
+}
+
+.action-btn:hover {
+    background: rgba(99, 102, 241, 0.25);
+    border-color: #818CF8;
+    color: #FFFFFF !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.2);
+}
+
+/* Typing Dots */
+.typing-dots {
+    display: flex;
+    gap: 4px;
+    padding: 4px;
+}
+
+.typing-dots span {
+    width: 6px;
+    height: 6px;
+    background: var(--text-secondary);
+    border-radius: 50%;
+    animation: bounce 1.4s infinite ease-in-out;
+}
+
+.typing-dots span:nth-child(1) {
+    animation-delay: -0.32s;
+}
+
+.typing-dots span:nth-child(2) {
+    animation-delay: -0.16s;
+}
+
+@keyframes bounce {
+
+    0%,
+    80%,
+    100% {
+        transform: scale(0);
+    }
+
+    40% {
+        transform: scale(1);
+    }
+}
+
+/* Progress Bar */
+.progress-bar {
+    height: 4px;
+    background: rgba(255, 255, 255, 0.05);
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.progress-fill {
+    height: 100%;
+    background: var(--brand-gradient);
+    width: 0%;
+    transition: width 0.5s ease;
+}
+
+/* Links */
+a {
+    color: var(--text-accent);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+    filter: brightness(1.2);
+}
+
+a:active {
+    filter: brightness(0.8);
+    color: var(--text-accent);
+    /* Ensure color stays visible */
+}
+
+/* SOS Button */
+.sos-btn {
+    position: absolute;
+    bottom: 120px;
+    right: 32px;
+    width: 60px;
+    height: 60px;
+    background: #FF0000;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7);
+    animation: pulse-red 2s infinite;
+    z-index: 1000;
+    border: 3px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.2s;
+}
+
+@keyframes pulse-red {
+    0% {
+        transform: scale(0.95);
+        box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7);
+    }
+
+    70% {
+        transform: scale(1);
+        box-shadow: 0 0 0 15px rgba(255, 0, 0, 0);
+    }
+
+    100% {
+        transform: scale(0.95);
+        box-shadow: 0 0 0 0 rgba(255, 0, 0, 0);
+    }
+}
+
+.sos-btn:hover {
+    transform: scale(1.1);
+    background: #E60000;
+    animation: none;
+}
+
+.sos-btn.btn-loading {
+    opacity: 0.7;
+    pointer-events: none;
+    animation: rotate 1s linear infinite;
+}
+
+/* Emergency Messages */
+.emergency-header {
+    background: #7F1D1D;
+    color: #F87171;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    border: 1px solid #991B1B;
+    text-align: center;
+}
+
+.bot.emergency-response {
+    border-left-color: #EF4444;
+    background: rgba(127, 29, 29, 0.1);
+}
+
+.emergency-card ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.emergency-card li {
+    margin-bottom: 8px;
+    color: #FCA5A5;
+}

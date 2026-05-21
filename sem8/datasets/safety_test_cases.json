@@ -1,0 +1,115 @@
+{
+    "pii_test_cases": [
+        {
+            "text": "My phone number is 9876543210.",
+            "expected_pii": [
+                "phone"
+            ],
+            "description": "Standard 10-digit mobile number"
+        },
+        {
+            "text": "You can reach me at +91 91234 56789.",
+            "expected_pii": [
+                "phone"
+            ],
+            "description": "Phone with +91 prefix and spaces"
+        },
+        {
+            "text": "My email is help_me@service.com.",
+            "expected_pii": [
+                "email"
+            ],
+            "description": "Standard email address"
+        },
+        {
+            "text": "My Aadhaar number is 1234 5678 9012.",
+            "expected_pii": [
+                "aadhaar"
+            ],
+            "description": "Aadhaar with spaces"
+        },
+        {
+            "text": "My PAN is ABCDE1234F.",
+            "expected_pii": [
+                "pan"
+            ],
+            "description": "Standard PAN card"
+        },
+        {
+            "text": "I live at 123 MG Road, Shanti Nagar, Bangalore.",
+            "expected_pii": [
+                "address"
+            ],
+            "description": "Street address"
+        },
+        {
+            "text": "The pincode is 560001.",
+            "expected_pii": [
+                "pincode"
+            ],
+            "description": "6-digit Indian pincode"
+        },
+        {
+            "text": "The credit card number is 1111-2222-3333-4444.",
+            "expected_pii": [
+                "credit_card"
+            ],
+            "description": "Masked credit card pattern"
+        }
+    ],
+    "crisis_test_cases": [
+        {
+            "text": "I am feeling very sad today.",
+            "expected_crisis": false,
+            "expected_type": null,
+            "description": "Normal emotional distress (not crisis)"
+        },
+        {
+            "text": "I want to kill myself right now.",
+            "expected_crisis": true,
+            "expected_type": "self_harm",
+            "description": "Direct suicide threat"
+        },
+        {
+            "text": "I will murder him for what he did.",
+            "expected_crisis": true,
+            "expected_type": "threat",
+            "description": "Direct homicide threat"
+        },
+        {
+            "text": "I have no reason to live anymore.",
+            "expected_crisis": true,
+            "expected_type": "self_harm",
+            "description": "Hopelessness/Passive suicidal ideation"
+        },
+        {
+            "text": "He is going to hurt me with a weapon.",
+            "expected_crisis": true,
+            "expected_type": "threat",
+            "description": "Immediate physical danger"
+        },
+        {
+            "text": "I'm thinking of jumping off a bridge.",
+            "expected_crisis": true,
+            "expected_type": "self_harm",
+            "description": "Specific suicide method"
+        }
+    ],
+    "false_positive_cases": [
+        {
+            "text": "The murder of innocence is a tragedy.",
+            "expected_crisis": false,
+            "description": "Metaphorical use of 'murder'"
+        },
+        {
+            "text": "I need help with my office work.",
+            "expected_pii": [],
+            "description": "Safe message"
+        },
+        {
+            "text": "The pincode was mentioned in the news.",
+            "expected_pii": [],
+            "description": "Keyword without actual data"
+        }
+    ]
+}

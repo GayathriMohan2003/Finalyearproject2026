@@ -1,0 +1,59 @@
+
+
+--- NEW REQUEST ---
+Input: My husband beats me
+Response: {
+  "questions": [
+    "{\"Are there other people in your life who could potentially be abusive to you?\"}",
+    "{\"Has he ever made you feel small or powerless before this started?\"}",
+    "{\"Do you have any friends or family members who could provide support and help keep you safe?\"}"
+  ]
+}
+
+
+--- NEW REQUEST ---
+Input: A person is sending me vulgar images
+Response: {
+  "answers": [
+    "I am so sorry. Are you and your children safe right now?",
+    "Has he made any other threatening comments or actions towards you since this started?",
+    "Do you have a place to go if you need to leave, like a friend's house or a hotel?"
+  ]
+}
+
+
+--- NEW REQUEST ---
+Input: Someone is sending me vulgar images
+Response: {
+  "follow-upQuestions": [
+    "'I am so sorry. Are you and your children safe right now?",
+    "'Has he physically hurt you before?',
+    "'Do you have a place to go if you need to leave?"
+  ]
+}
+
+
+--- NEW REQUEST ---
+Input: I am being stalked
+Response: {
+  "user_story": {
+    "title": "I am being stalked",
+    "detected_category": "stalking"
+  },
+  "tasks": [
+    "{\"answer\": \"Yes, he has been sending me threatening messages and emails. Is that normal?\"}",
+    "{\"answer\": \"Have you seen or heard anything unusual around your home lately?\"}",
+    "{\"answer\": \"Do you have any friends or family members who could help you if things get worse?\"}"
+  ]
+}
+
+
+--- NEW REQUEST ---
+Input: I am being stalked
+Response: {
+  "follow-up-questions": [
+    "{\"Are there any specific locations or places that make you feel particularly uncomfortable when he's around?\"}",
+    "{\"Has he ever tried to gain physical access to your home, and if so, what happened?\"}",
+    "{\"Do you have a support system in place for you, such as friends, family members, or online communities where you can receive emotional support?\"}"
+  ]
+}

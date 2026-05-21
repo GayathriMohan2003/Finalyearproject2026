@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Legal Aid Chatbot</title>
+  <meta name="description"
+    content="Get reliable legal guidance and support resources for harassment, domestic violence, and workplace issues.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+  <div class="chat-wrapper">
+    <div class="container">
+      <div id="sosBtn" class="sos-btn" onclick="triggerSOS()" title="Emergency Help">SOS</div>
+      <header>
+        <div class="header-top">
+          <h1>⚖️ Legal Aid Chatbot</h1>
+          <a href="/logout" class="logout-link">Logout</a>
+        </div>
+        <p class="subtitle">Get reliable legal guidance and support resources.</p>
+      </header>
+
+      <div id="chat">
+        <!-- Welcome message -->
+        <div class="bot welcome-message">
+          <p>💙 <strong>Welcome.</strong> I'm here to help you with legal guidance and support.</p>
+          <p>Please describe your situation, and I'll guide you step by step. Everything you share is confidential.</p>
+        </div>
+      </div>
+
+      <div class="progress-bar" id="progressBar" style="display: none;">
+        <div class="progress-fill" id="progressFill"></div>
+        <span class="progress-text" id="progressText">Question 1 of 10</span>
+      </div>
+
+      <div class="input-area">
+        <textarea id="input" placeholder="Describe your situation..." onkeydown="handleEnter(event)"></textarea>
+
+        <div class="actions">
+          <label for="imageUpload" class="image-btn" title="Attach an image">📎</label>
+          <input type="file" id="imageUpload" style="display: none;" accept="image/*">
+          <button class="send-btn" onclick="sendMessage()" id="sendBtn">Send</button>
+        </div>
+      </div>
+
+      <div class="site-footer">
+        <span>Privacy-first • Not legal advice • Resources provided for support</span>
+        <button class="reset-btn" onclick="resetConversation()" title="Start over">🔄 New Chat</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const chat = document.getElementById("chat");
+    const input = document.getElementById("input");
+    const imageUpload = document.getElementById("imageUpload");
+    const progressBar = document.getElementById("progressBar");
+    const progressFill = document.getElementById("progressFill");
+    const progressText = document.getElementById("progressText");
+
+    // Generate a unique session ID
+    let sessionId = localStorage.getItem('chatSessionId');
+    if (!sessionId) {
+      sessionId = 'session_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+      localStorage.setItem('chatSessionId', sessionId);
+    }
+
+    function addMessage(content, type = "bot") {
+      const msgDiv = document.createElement("div");
+      msgDiv.className = type;
+
+      if (content instanceof HTMLImageElement) {
+        msgDiv.appendChild(content);
+      } else {
+        msgDiv.innerHTML = content;
+      }
+
+      chat.appendChild(msgDiv);
+      chat.scrollTop = chat.scrollHeight;
+    }
+
+    function addTypingIndicator() {
+      const typingDiv = document.createElement("div");
+      typingDiv.className = "bot typing";
+      typingDiv.id = "typingIndicator";
+      typingDiv.innerHTML = `<div class="typing-dots"><span></span><span></span><span></span></div>`;
+      chat.appendChild(typingDiv);
+      chat.scrollTop = chat.scrollHeight;
+    }
+
+    function removeTypingIndicator() {
+      const typing = document.getElementById("typingIndicator");
+      if (typing) typing.remove();
+    }
+
+    function updateProgress(current, total) {
+      if (current && total) {
+        progressBar.style.display = "flex";
+        const percent = (current / total) * 100;
+        progressFill.style.width = percent + "%";
+        progressText.textContent = `Question ${current} of ${total}`;
+      } else {
+        progressBar.style.display = "none";
+      }
+    }
+
+    async function sendMessage() {
+      const message = input.value.trim();
+      if (!message) return;
+
+      addMessage(`${message}`, "user");
+      input.value = "";
+
+      // Disable send button and show typing
+      const sendBtn = document.getElementById("sendBtn");
+      sendBtn.disabled = true;
+      addTypingIndicator();
+
+      try {
+        const res = await fetch("/chat", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ message, session_id: sessionId })
+        });
+
+        const data = await res.json();
+        removeTypingIndicator();
+        sendBtn.disabled = false;
+
+        // Build response HTML
+        let html = "";
+
+        // Main message with emotional support
+        if (data.message) {
+          html += `<p class="support-message">${data.message}</p>`;
+        }
+
+        // Empowerment message
+        if (data.empowerment) {
+          html += `<p class="empowerment-message">✨ ${data.empowerment}</p>`;
+        }
+
+        // Next question (if in intake flow)
+        if (data.question) {
+          html += `<p class="question-prompt"><strong>📝 ${data.question}</strong></p>`;
+        }
+
+        // Update progress bar
+        if (data.state === "intake") {
+          updateProgress(data.question_number, data.total_questions);
+        } else {
+          updateProgress(null, null);
+        }
+
+        // Show resources (only at the end)
+        if (data.show_resources) {
+
+          // 🤖 LLM Advice (New)
+          if (data.llm_advice) {
+            html += `<h3>🤖 AI Legal Guidance</h3>`;
+            // Format the markdown-style text from LLM
+            const formattedAdvice = data.llm_advice.replace(/\n/g, '<br>').replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+            html += `<div class="card llm-card">${formattedAdvice}</div>`;
+          }
+
+          // 📖 Legal Definition (Wiki API)
+          if (data.legal_wiki) {
+            html += `<h3>📖 Legal Context</h3>`;
+            html += `<div class="card wiki-card">
+              <strong>${data.legal_wiki.title}</strong>: ${data.legal_wiki.extract}
+              <br><small><a href="${data.legal_wiki.url}" target="_blank">Read more on Wikipedia</a></small>
+            </div>`;
+          }
+
+          // 📰 Latest Legal News (Web Scraping)
+          if (data.latest_news?.length) {
+            html += `<h3>📰 Related Legal News</h3>`;
+            html += `<ul class="news-list">`;
+            data.latest_news.forEach(n => {
+              html += `<li><a href="${n.link}" target="_blank" class="news-item-link">${n.title}</a></li>`;
+            });
+            html += `</ul>`;
+          }
+
+          // Legal Sections
+          if (data.legal_sections?.length) {
+            html += `<h3>📜 Applicable Legal Sections (Database)</h3>`;
+            data.legal_sections.forEach(s => {
+              html += `<div class="card legal-card">
+                <strong>${s.section}</strong>: ${s.title}
+                <br><small>${s.description}</small>
+                <br><span class="punishment">⚖️ Punishment: ${s.punishment}</span>
+              </div>`;
+            });
+          }
+
+          // Lawyers
+          if (data.lawyers?.length) {
+            html += `<h3>👩‍⚖️ Recommended Lawyers</h3>`;
+            data.lawyers.forEach(l => {
+              const fields = l.fields ? l.fields.join(", ") : "";
+              const phone = l.mobile || 'N/A';
+              const isInvalidPhone = !phone || phone === 'N/A' || phone.includes("Contact");
+
+              html += `<div class="card lawyer-card">
+                <strong>${l.name}</strong>
+                <br>📍 ${l.location}
+                <div style="margin-top: 8px;">
+                  ${isInvalidPhone
+                  ? `<a href="https://www.google.com/search?q=${l.name}+lawyer+${l.location}+contact" target="_blank" class="action-btn">🔍 Search Contact</a>`
+                  : `<a href="tel:${phone}" class="action-btn">📞 Call: ${phone}</a>`
+                }
+                </div>
+                ${fields ? `<div style="margin-top: 6px;"><small style="opacity: 0.8">Specializes in: ${fields}</small></div>` : ""}
+              </div>`;
+            });
+          }
+
+          // Helplines
+          if (data.helplines?.length) {
+            html += `<h3>📞 Emergency Helplines</h3>`;
+            data.helplines.forEach(h => {
+              html += `<div class="card helpline-card">
+                <strong>${h.name}</strong> — <a href="tel:${h.number}">${h.number}</a>
+                <br><small>${h.service || ''}</small>
+              </div>`;
+            });
+          }
+
+          // Police Stations
+          if (data.police_stations?.length) {
+            html += `<h3>🚓 Nearby Police Stations</h3>`;
+            data.police_stations.forEach(p => {
+              const phone = p.phone_mobile || p.phone_landline || 'N/A';
+              const isInvalidPhone = !phone || phone === 'N/A' || phone.includes("Contact");
+
+              html += `<div class="card police-card">
+                <strong>${p.name}</strong>
+                <br>📍 ${p.area}
+                <div style="margin-top: 8px;">
+                  ${isInvalidPhone
+                  ? `<a href="https://www.google.com/search?q=${p.name}+police+station+${p.area}+contact" target="_blank" class="action-btn">🔍 Search Contact</a>`
+                  : `<a href="tel:${phone}" class="action-btn">📞 Call: ${phone}</a>`
+                }
+                </div>
+              </div>`;
+            });
+          }
+
+          // FIR Guidance
+          if (data.fir_guidance?.length) {
+            html += `<h3>📋 How to File an FIR</h3>`;
+            html += `<div class="card fir-card"><ol>`;
+            data.fir_guidance.forEach(step => {
+              html += `<li>${step}</li>`;
+            });
+            html += `</ol></div>`;
+          }
+
+          // Evidence Tips
+          if (data.evidence_tips?.length) {
+            html += `<h3>💡 Evidence Collection Tips</h3>`;
+            html += `<div class="card evidence-card"><ul>`;
+            data.evidence_tips.forEach(tip => {
+              html += `<li>${tip}</li>`;
+            });
+            html += `</ul></div>`;
+          }
+        }
+
+        addMessage(html, "bot");
+
+      } catch (err) {
+        console.error(err);
+        removeTypingIndicator();
+        document.getElementById("sendBtn").disabled = false;
+        addMessage("⚠️ Sorry, something went wrong. Please try again.", "bot error");
+      }
+    }
+
+    function handleEnter(event) {
+      if (event.key === "Enter" && !event.shiftKey) {
+        event.preventDefault();
+        sendMessage();
+      }
+    }
+
+    async function resetConversation() {
+      try {
+        await fetch("/reset", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" }
+        });
+
+        // Generate new session ID
+        sessionId = 'session_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+        localStorage.setItem('chatSessionId', sessionId);
+
+        // Clear chat
+        chat.innerHTML = `
+          <div class="bot welcome-message">
+            <p>💙 <strong>Welcome.</strong> I'm here to help you with legal guidance and support.</p>
+            <p>Please describe your situation, and I'll guide you step by step. Everything you share is confidential.</p>
+          </div>
+        `;
+
+        updateProgress(null, null);
+
+      } catch (err) {
+        console.error("Reset error:", err);
+      }
+    }
+
+    // Handle image upload
+    imageUpload.addEventListener("change", () => {
+      if (imageUpload.files.length === 0) return;
+      const file = imageUpload.files[0];
+      const img = document.createElement("img");
+      img.src = URL.createObjectURL(file);
+      img.style.maxWidth = "200px";
+      img.style.borderRadius = "12px";
+      addMessage(img, "user");
+      imageUpload.value = "";
+    });
+
+    async function triggerSOS() {
+      if (!confirm("Are you in immediate danger? This will activate the emergency SOS system.")) return;
+
+      const sosBtn = document.getElementById("sosBtn");
+      sosBtn.classList.add("btn-loading");
+      addMessage("🆘 <strong>SOS SIGNAL SENT.</strong> Fetching emergency resources...", "user");
+
+      try {
+        const res = await fetch("/sos", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ session_id: sessionId })
+        });
+
+        const data = await res.json();
+        sosBtn.classList.remove("btn-loading");
+
+        if (data.success) {
+          let html = `<div class="emergency-header">🆘 ${data.message}</div>`;
+
+          if (data.emergency_instructions) {
+            html += `<h3>⚠️ Immediate Action Steps</h3>`;
+            html += `<div class="card emergency-card"><ul>`;
+            data.emergency_instructions.forEach(step => {
+              html += `<li>${step}</li>`;
+            });
+            html += `</ul></div>`;
+          }
+
+          if (data.helplines?.length) {
+            html += `<h3>📞 Emergency Helplines</h3>`;
+            data.helplines.forEach(h => {
+              html += `<div class="card helpline-card">
+                <strong>${h.name}</strong> — <a href="tel:${h.number}">${h.number}</a>
+                <br><small>${h.service || ''}</small>
+              </div>`;
+            });
+          }
+
+          if (data.police_stations?.length) {
+            html += `<h3>🚓 Nearby Police Contacts</h3>`;
+            data.police_stations.forEach(p => {
+              const phone = p.phone_mobile || p.phone_landline || 'N/A';
+              html += `<div class="card police-card">
+                <strong>${p.name}</strong>
+                <br>📍 ${p.area}
+                <div style="margin-top: 8px;">
+                  <a href="tel:${phone}" class="action-btn">📞 Call: ${phone}</a>
+                </div>
+              </div>`;
+            });
+          }
+
+          addMessage(html, "bot emergency-response");
+        } else {
+          addMessage("⚠️ SOS System Error: Please call 112 immediately.", "bot error");
+        }
+      } catch (err) {
+        console.error(err);
+        sosBtn.classList.remove("btn-loading");
+        addMessage("⚠️ Failed to reach SOS system. Please call 112.", "bot error");
+      }
+    }
+  </script>
+</body>
+
+</html>

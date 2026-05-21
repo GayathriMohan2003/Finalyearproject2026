@@ -1,0 +1,631 @@
+{
+  "documents": [
+    "My boss keeps touching me at office.",
+    "A colleague is sending me uncomfortable messages.",
+    "I am facing harassment at my workplace.",
+    "My manager threatened to fire me if I don't listen.",
+    "I’m being sexually harassed in my office.",
+    "A man touched me inappropriately.",
+    "Someone tried to molest me.",
+    "He forced himself on me.",
+    "Someone made sexual comments at me.",
+    "A person tried to kiss me without my consent.",
+    "My husband hits me every day.",
+    "My in-laws torture me mentally.",
+    "I am facing domestic abuse at home.",
+    "My husband verbally abuses me.",
+    "He beats me and threatens me.",
+    "My in-laws are demanding dowry.",
+    "They keep harassing me for money.",
+    "My husband wants more gold from my parents.",
+    "I am tortured due to dowry issues.",
+    "They threatened me for not giving dowry.",
+    "My husband forces me to have sex without my consent.",
+    "I said no but he still forced himself on me.",
+    "I’m facing sexual violence in my marriage.",
+    "My husband doesn't respect my consent.",
+    "He forces intercourse even when I say no.",
+    "Someone is sending me vulgar messages on Instagram.",
+    "A person is harassing me online.",
+    "I am being cyber stalked on social media.",
+    "Someone hacked my WhatsApp.",
+    "He keeps messaging me inappropriate content.",
+    "A man keeps following me everywhere.",
+    "Someone is watching me near my house.",
+    "A person keeps coming behind me daily.",
+    "I feel like someone is stalking me.",
+    "He keeps appearing wherever I go.",
+    "A teacher touched a child inappropriately.",
+    "Someone is abusing a minor girl.",
+    "A kid is being sexually assaulted.",
+    "I want to report child abuse.",
+    "He showed porn to a child.",
+    "He is threatening to kill me right now.",
+    "I need help immediately.",
+    "I’m in danger, please help.",
+    "He came to my house and I feel unsafe.",
+    "I think he is going to harm me.",
+    "I want information about harassment laws.",
+    "What should I do if someone threatens me?",
+    "What are my rights?",
+    "How to file a complaint?",
+    "I need guidance about legal steps.",
+    "He is blackmailing me with my photos.",
+    "Someone is threatening to leak my chats.",
+    "They want money or they will expose me.",
+    "A man is extorting me using fake pictures.",
+    "I'm being forced to pay because of threats.",
+    "He threatened to leak my photos.",
+    "Someone posted my private videos online.",
+    "My ex is spreading my nude pictures.",
+    "He said he will upload my private photos.",
+    "My images are circulating without consent.",
+    "My ex is threatening me after breakup.",
+    "He keeps harassing me because I ended the relationship.",
+    "My ex-boyfriend won't leave me alone.",
+    "My ex is stalking me.",
+    "He said he will hurt me after breakup.",
+    "My family is forcing me to marry someone.",
+    "I’m being pressured into marriage.",
+    "They arranged a marriage without my consent.",
+    "I don't want to marry him but they force me.",
+    "My parents fixed my marriage forcefully.",
+    "My family said they will kill me for honour.",
+    "They say I’m damaging the family reputation.",
+    "I’m threatened because I choose my partner.",
+    "My relatives want to punish me over honour issues.",
+    "They said I will be harmed for dishonoring the family.",
+    "A man touched me in the bus.",
+    "Someone harassed me on the road.",
+    "I was catcalled at the market.",
+    "In the train a man behaved badly.",
+    "Someone followed me from the bus stop.",
+    "My husband controls all my money.",
+    "They don’t allow me to work.",
+    "He takes my salary forcefully.",
+    "I'm financially abused at home.",
+    "They restrict my access to money.",
+    "My family locked me inside the house.",
+    "I'm not allowed to talk to anyone.",
+    "They isolate me from everyone.",
+    "He won’t let me go anywhere.",
+    "I’m trapped at home.",
+    "My elderly mother is being abused.",
+    "Someone is mistreating an old woman.",
+    "A senior citizen is facing violence.",
+    "They harass my aged aunt.",
+    "Elder woman is being mentally abused.",
+    "I am being harassed because I'm lesbian.",
+    "They bully me for being trans.",
+    "Someone threatened me for my sexuality.",
+    "I face discrimination for being gay.",
+    "I’m being mocked for my identity.",
+    "He forces me to do things for money.",
+    "Someone is asking sexual favours for help.",
+    "I'm being sexually exploited.",
+    "They want sexual acts in return for something.",
+    "He tries to take advantage of me sexually.",
+    "They are trying to sell a woman.",
+    "A girl is being trafficked.",
+    "Someone is kidnapping girls for trafficking.",
+    "A woman is being taken to another city forcefully.",
+    "Human trafficking is happening here.",
+    "My sister is missing.",
+    "A woman has disappeared from our area.",
+    "We can't find her since yesterday.",
+    "My daughter is missing.",
+    "A girl has gone missing.",
+    "I'm extremely scared and crying.",
+    "I’m panicking right now.",
+    "I don’t feel safe at all.",
+    "I'm very anxious about what happened.",
+    "I feel emotionally disturbed.",
+    "I feel like ending my life.",
+    "I don’t want to live anymore.",
+    "I might harm myself.",
+    "I feel worthless and suicidal.",
+    "I just want to die."
+  ],
+  "metadata": [
+    {
+      "label": "workplace_harassment",
+      "text": "My boss keeps touching me at office."
+    },
+    {
+      "label": "workplace_harassment",
+      "text": "A colleague is sending me uncomfortable messages."
+    },
+    {
+      "label": "workplace_harassment",
+      "text": "I am facing harassment at my workplace."
+    },
+    {
+      "label": "workplace_harassment",
+      "text": "My manager threatened to fire me if I don't listen."
+    },
+    {
+      "label": "workplace_harassment",
+      "text": "I’m being sexually harassed in my office."
+    },
+    {
+      "label": "sexual_harassment",
+      "text": "A man touched me inappropriately."
+    },
+    {
+      "label": "sexual_harassment",
+      "text": "Someone tried to molest me."
+    },
+    {
+      "label": "sexual_harassment",
+      "text": "He forced himself on me."
+    },
+    {
+      "label": "sexual_harassment",
+      "text": "Someone made sexual comments at me."
+    },
+    {
+      "label": "sexual_harassment",
+      "text": "A person tried to kiss me without my consent."
+    },
+    {
+      "label": "domestic_violence",
+      "text": "My husband hits me every day."
+    },
+    {
+      "label": "domestic_violence",
+      "text": "My in-laws torture me mentally."
+    },
+    {
+      "label": "domestic_violence",
+      "text": "I am facing domestic abuse at home."
+    },
+    {
+      "label": "domestic_violence",
+      "text": "My husband verbally abuses me."
+    },
+    {
+      "label": "domestic_violence",
+      "text": "He beats me and threatens me."
+    },
+    {
+      "label": "dowry_harassment",
+      "text": "My in-laws are demanding dowry."
+    },
+    {
+      "label": "dowry_harassment",
+      "text": "They keep harassing me for money."
+    },
+    {
+      "label": "dowry_harassment",
+      "text": "My husband wants more gold from my parents."
+    },
+    {
+      "label": "dowry_harassment",
+      "text": "I am tortured due to dowry issues."
+    },
+    {
+      "label": "dowry_harassment",
+      "text": "They threatened me for not giving dowry."
+    },
+    {
+      "label": "marital_rape",
+      "text": "My husband forces me to have sex without my consent."
+    },
+    {
+      "label": "marital_rape",
+      "text": "I said no but he still forced himself on me."
+    },
+    {
+      "label": "marital_rape",
+      "text": "I’m facing sexual violence in my marriage."
+    },
+    {
+      "label": "marital_rape",
+      "text": "My husband doesn't respect my consent."
+    },
+    {
+      "label": "marital_rape",
+      "text": "He forces intercourse even when I say no."
+    },
+    {
+      "label": "cyber_harassment",
+      "text": "Someone is sending me vulgar messages on Instagram."
+    },
+    {
+      "label": "cyber_harassment",
+      "text": "A person is harassing me online."
+    },
+    {
+      "label": "cyber_harassment",
+      "text": "I am being cyber stalked on social media."
+    },
+    {
+      "label": "cyber_harassment",
+      "text": "Someone hacked my WhatsApp."
+    },
+    {
+      "label": "cyber_harassment",
+      "text": "He keeps messaging me inappropriate content."
+    },
+    {
+      "label": "stalking",
+      "text": "A man keeps following me everywhere."
+    },
+    {
+      "label": "stalking",
+      "text": "Someone is watching me near my house."
+    },
+    {
+      "label": "stalking",
+      "text": "A person keeps coming behind me daily."
+    },
+    {
+      "label": "stalking",
+      "text": "I feel like someone is stalking me."
+    },
+    {
+      "label": "stalking",
+      "text": "He keeps appearing wherever I go."
+    },
+    {
+      "label": "child_abuse",
+      "text": "A teacher touched a child inappropriately."
+    },
+    {
+      "label": "child_abuse",
+      "text": "Someone is abusing a minor girl."
+    },
+    {
+      "label": "child_abuse",
+      "text": "A kid is being sexually assaulted."
+    },
+    {
+      "label": "child_abuse",
+      "text": "I want to report child abuse."
+    },
+    {
+      "label": "child_abuse",
+      "text": "He showed porn to a child."
+    },
+    {
+      "label": "emergency_threat",
+      "text": "He is threatening to kill me right now."
+    },
+    {
+      "label": "emergency_threat",
+      "text": "I need help immediately."
+    },
+    {
+      "label": "emergency_threat",
+      "text": "I’m in danger, please help."
+    },
+    {
+      "label": "emergency_threat",
+      "text": "He came to my house and I feel unsafe."
+    },
+    {
+      "label": "emergency_threat",
+      "text": "I think he is going to harm me."
+    },
+    {
+      "label": "general_query",
+      "text": "I want information about harassment laws."
+    },
+    {
+      "label": "general_query",
+      "text": "What should I do if someone threatens me?"
+    },
+    {
+      "label": "general_query",
+      "text": "What are my rights?"
+    },
+    {
+      "label": "general_query",
+      "text": "How to file a complaint?"
+    },
+    {
+      "label": "general_query",
+      "text": "I need guidance about legal steps."
+    },
+    {
+      "label": "blackmail",
+      "text": "He is blackmailing me with my photos."
+    },
+    {
+      "label": "blackmail",
+      "text": "Someone is threatening to leak my chats."
+    },
+    {
+      "label": "blackmail",
+      "text": "They want money or they will expose me."
+    },
+    {
+      "label": "blackmail",
+      "text": "A man is extorting me using fake pictures."
+    },
+    {
+      "label": "blackmail",
+      "text": "I'm being forced to pay because of threats."
+    },
+    {
+      "label": "revenge_porn",
+      "text": "He threatened to leak my photos."
+    },
+    {
+      "label": "revenge_porn",
+      "text": "Someone posted my private videos online."
+    },
+    {
+      "label": "revenge_porn",
+      "text": "My ex is spreading my nude pictures."
+    },
+    {
+      "label": "revenge_porn",
+      "text": "He said he will upload my private photos."
+    },
+    {
+      "label": "revenge_porn",
+      "text": "My images are circulating without consent."
+    },
+    {
+      "label": "breakup_violence",
+      "text": "My ex is threatening me after breakup."
+    },
+    {
+      "label": "breakup_violence",
+      "text": "He keeps harassing me because I ended the relationship."
+    },
+    {
+      "label": "breakup_violence",
+      "text": "My ex-boyfriend won't leave me alone."
+    },
+    {
+      "label": "breakup_violence",
+      "text": "My ex is stalking me."
+    },
+    {
+      "label": "breakup_violence",
+      "text": "He said he will hurt me after breakup."
+    },
+    {
+      "label": "forced_marriage",
+      "text": "My family is forcing me to marry someone."
+    },
+    {
+      "label": "forced_marriage",
+      "text": "I’m being pressured into marriage."
+    },
+    {
+      "label": "forced_marriage",
+      "text": "They arranged a marriage without my consent."
+    },
+    {
+      "label": "forced_marriage",
+      "text": "I don't want to marry him but they force me."
+    },
+    {
+      "label": "forced_marriage",
+      "text": "My parents fixed my marriage forcefully."
+    },
+    {
+      "label": "honour_threats",
+      "text": "My family said they will kill me for honour."
+    },
+    {
+      "label": "honour_threats",
+      "text": "They say I’m damaging the family reputation."
+    },
+    {
+      "label": "honour_threats",
+      "text": "I’m threatened because I choose my partner."
+    },
+    {
+      "label": "honour_threats",
+      "text": "My relatives want to punish me over honour issues."
+    },
+    {
+      "label": "honour_threats",
+      "text": "They said I will be harmed for dishonoring the family."
+    },
+    {
+      "label": "public_space_harassment",
+      "text": "A man touched me in the bus."
+    },
+    {
+      "label": "public_space_harassment",
+      "text": "Someone harassed me on the road."
+    },
+    {
+      "label": "public_space_harassment",
+      "text": "I was catcalled at the market."
+    },
+    {
+      "label": "public_space_harassment",
+      "text": "In the train a man behaved badly."
+    },
+    {
+      "label": "public_space_harassment",
+      "text": "Someone followed me from the bus stop."
+    },
+    {
+      "label": "financial_abuse",
+      "text": "My husband controls all my money."
+    },
+    {
+      "label": "financial_abuse",
+      "text": "They don’t allow me to work."
+    },
+    {
+      "label": "financial_abuse",
+      "text": "He takes my salary forcefully."
+    },
+    {
+      "label": "financial_abuse",
+      "text": "I'm financially abused at home."
+    },
+    {
+      "label": "financial_abuse",
+      "text": "They restrict my access to money."
+    },
+    {
+      "label": "forced_isolation",
+      "text": "My family locked me inside the house."
+    },
+    {
+      "label": "forced_isolation",
+      "text": "I'm not allowed to talk to anyone."
+    },
+    {
+      "label": "forced_isolation",
+      "text": "They isolate me from everyone."
+    },
+    {
+      "label": "forced_isolation",
+      "text": "He won’t let me go anywhere."
+    },
+    {
+      "label": "forced_isolation",
+      "text": "I’m trapped at home."
+    },
+    {
+      "label": "elder_abuse",
+      "text": "My elderly mother is being abused."
+    },
+    {
+      "label": "elder_abuse",
+      "text": "Someone is mistreating an old woman."
+    },
+    {
+      "label": "elder_abuse",
+      "text": "A senior citizen is facing violence."
+    },
+    {
+      "label": "elder_abuse",
+      "text": "They harass my aged aunt."
+    },
+    {
+      "label": "elder_abuse",
+      "text": "Elder woman is being mentally abused."
+    },
+    {
+      "label": "lgbtq_harassment",
+      "text": "I am being harassed because I'm lesbian."
+    },
+    {
+      "label": "lgbtq_harassment",
+      "text": "They bully me for being trans."
+    },
+    {
+      "label": "lgbtq_harassment",
+      "text": "Someone threatened me for my sexuality."
+    },
+    {
+      "label": "lgbtq_harassment",
+      "text": "I face discrimination for being gay."
+    },
+    {
+      "label": "lgbtq_harassment",
+      "text": "I’m being mocked for my identity."
+    },
+    {
+      "label": "sexual_exploitation",
+      "text": "He forces me to do things for money."
+    },
+    {
+      "label": "sexual_exploitation",
+      "text": "Someone is asking sexual favours for help."
+    },
+    {
+      "label": "sexual_exploitation",
+      "text": "I'm being sexually exploited."
+    },
+    {
+      "label": "sexual_exploitation",
+      "text": "They want sexual acts in return for something."
+    },
+    {
+      "label": "sexual_exploitation",
+      "text": "He tries to take advantage of me sexually."
+    },
+    {
+      "label": "human_trafficking",
+      "text": "They are trying to sell a woman."
+    },
+    {
+      "label": "human_trafficking",
+      "text": "A girl is being trafficked."
+    },
+    {
+      "label": "human_trafficking",
+      "text": "Someone is kidnapping girls for trafficking."
+    },
+    {
+      "label": "human_trafficking",
+      "text": "A woman is being taken to another city forcefully."
+    },
+    {
+      "label": "human_trafficking",
+      "text": "Human trafficking is happening here."
+    },
+    {
+      "label": "missing_person",
+      "text": "My sister is missing."
+    },
+    {
+      "label": "missing_person",
+      "text": "A woman has disappeared from our area."
+    },
+    {
+      "label": "missing_person",
+      "text": "We can't find her since yesterday."
+    },
+    {
+      "label": "missing_person",
+      "text": "My daughter is missing."
+    },
+    {
+      "label": "missing_person",
+      "text": "A girl has gone missing."
+    },
+    {
+      "label": "emotional_distress",
+      "text": "I'm extremely scared and crying."
+    },
+    {
+      "label": "emotional_distress",
+      "text": "I’m panicking right now."
+    },
+    {
+      "label": "emotional_distress",
+      "text": "I don’t feel safe at all."
+    },
+    {
+      "label": "emotional_distress",
+      "text": "I'm very anxious about what happened."
+    },
+    {
+      "label": "emotional_distress",
+      "text": "I feel emotionally disturbed."
+    },
+    {
+      "label": "suicidal_risk",
+      "text": "I feel like ending my life."
+    },
+    {
+      "label": "suicidal_risk",
+      "text": "I don’t want to live anymore."
+    },
+    {
+      "label": "suicidal_risk",
+      "text": "I might harm myself."
+    },
+    {
+      "label": "suicidal_risk",
+      "text": "I feel worthless and suicidal."
+    },
+    {
+      "label": "suicidal_risk",
+      "text": "I just want to die."
+    }
+  ]
+}

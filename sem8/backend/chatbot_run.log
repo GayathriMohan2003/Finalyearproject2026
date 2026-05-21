@@ -1,0 +1,32 @@
+⚠️ Ollama is not running. Please start Ollama service.
+🧠 Loading embedding model...
+📂 Loading from detected cache path: /Users/gayathrimohan/.cache/huggingface/hub/models--sentence-transformers--all-MiniLM-L6-v2/snapshots/c9745ed1d9f207416be6d2e6f8de32d1f16199bf
+✅ Loaded embedding model.
+✅ Loaded FAISS index: lawyers
+✅ Loaded FAISS index: legal_sections
+✅ Loaded FAISS index: ngo_helplines
+✅ Loaded FAISS index: police_stations
+✅ Loaded FAISS index: emotional_support
+✅ Loaded FAISS index: intent_classification
+🛡️ Initializing Content Safety System...
+✅ Safety system ready!
+🔐 Initializing Secure Evidence Vault...
+🔑 Loaded existing vault encryption key from file
+🔐 Secure Evidence Vault initialized
+✅ Secure Vault ready!
+🚀 Starting Legal Aid Chatbot API...
+📁 Frontend: /Users/gayathrimohan/Desktop/s8 project/sem8/frontend
+📁 Datasets: /Users/gayathrimohan/Desktop/s8 project/sem8/datasets
+📊 Intake questions loaded: 7
+ * Serving Flask app 'chatbot'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+[33mPress CTRL+C to quit[0m
+ * Restarting with watchdog (fsevents)
+ * Debugger is active!
+ * Debugger PIN: 114-896-482
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/loky-6500-_cqs9s51'}
+  warnings.warn(
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/loky-6610-bs9q6pfw'}
+  warnings.warn(

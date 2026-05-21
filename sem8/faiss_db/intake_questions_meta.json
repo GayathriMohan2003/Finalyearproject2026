@@ -1,0 +1,30 @@
+[
+  {
+    "field": "incident_date",
+    "question": "When did the incident happen? Please specify the date and approximate time."
+  },
+  {
+    "field": "incident_start_period",
+    "question": "When did the harassment or violence first start?"
+  },
+  {
+    "field": "accused_details",
+    "question": "Who is responsible for this incident? Please mention their relationship or role."
+  },
+  {
+    "field": "incident_description",
+    "question": "Can you describe the incident in simple words? Please mention what exactly happened."
+  },
+  {
+    "field": "location",
+    "question": "Where did the incident happen? (Home, workplace, public place, or online?)"
+  },
+  {
+    "field": "evidence",
+    "question": "Do you have any evidence such as messages, videos, photos, call recordings, or witnesses?"
+  },
+  {
+    "field": "threat_level",
+    "question": "Are you currently feeling unsafe or threatened?"
+  }
+]

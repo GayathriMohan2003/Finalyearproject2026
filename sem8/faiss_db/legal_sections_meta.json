@@ -1,0 +1,92 @@
+[
+  {
+    "section": "IPC 354",
+    "title": "Assault or Criminal Force to Woman with Intent to Outrage Modesty",
+    "description": "Covers physical harassment, unwanted touch, molestation attempts.",
+    "punishment": "Up to 5 years."
+  },
+  {
+    "section": "IPC 354A",
+    "title": "Sexual Harassment",
+    "description": "Unwelcome advances, sexual comments, showing pornography, inappropriate messages.",
+    "punishment": "1–3 years."
+  },
+  {
+    "section": "IPC 354B",
+    "title": "Disrobing",
+    "description": "Attempting to disrobe or forcefully removing a woman’s clothes.",
+    "punishment": "3–7 years."
+  },
+  {
+    "section": "IPC 354C",
+    "title": "Voyeurism",
+    "description": "Taking photos/videos of a woman without consent, especially in private settings.",
+    "punishment": "Up to 7 years."
+  },
+  {
+    "section": "IPC 354D",
+    "title": "Stalking",
+    "description": "Repeated messaging, online stalking, following a woman physically or digitally.",
+    "punishment": "Up to 3 years."
+  },
+  {
+    "section": "IPC 509",
+    "title": "Insulting Modesty of a Woman",
+    "description": "Sexually abusive words, gestures, insults, harassment through calls or messages.",
+    "punishment": "1–3 years."
+  },
+  {
+    "section": "IPC 506",
+    "title": "Criminal Intimidation",
+    "description": "Threatening the woman, threatening harm, threatening job loss or reputation damage.",
+    "punishment": "Up to 7 years."
+  },
+  {
+    "section": "IPC 294",
+    "title": "Obscene Acts and Songs",
+    "description": "Obscene behaviour, vulgar messages, or sexual content in public or digital spaces.",
+    "punishment": "Up to 3 months."
+  },
+  {
+    "section": "IPC 498A",
+    "title": "Cruelty by Husband or Relatives",
+    "description": "Physical or mental cruelty, harassment for dowry, torture, abuse.",
+    "punishment": "Up to 3 years + fine."
+  },
+  {
+    "section": "IPC 304B",
+    "title": "Dowry Death",
+    "description": "Woman's death within 7 years of marriage due to dowry harassment or cruelty.",
+    "punishment": "Minimum 7 years, can extend to life imprisonment."
+  },
+  {
+    "section": "IPC 406",
+    "title": "Criminal Breach of Trust",
+    "description": "Misuse of the woman's property, jewellery, Streedhan by husband or in-laws.",
+    "punishment": "Up to 3 years."
+  },
+  {
+    "section": "IPC 313",
+    "title": "Forced Miscarriage",
+    "description": "Causing miscarriage without woman's consent.",
+    "punishment": "Up to 10 years or life imprisonment."
+  },
+  {
+    "section": "IPC 315",
+    "title": "Act to Prevent Child Being Born Alive",
+    "description": "Acts done by family causing harm to pregnant woman or fetus.",
+    "punishment": "Up to 10 years."
+  },
+  {
+    "section": "IPC 375 (Exception 2)",
+    "title": "Marital Rape (Legal Explanation)",
+    "description": "Marital rape is NOT recognized in India unless the wife is under 18. But harassment, abuse, harm, forced intercourse CAN be charged under IPC 498A, 354, 376B (separation cases), Domestic Violence Act.",
+    "punishment": "Applicable sections vary."
+  },
+  {
+    "section": "IPC 376B",
+    "title": "Sexual Intercourse by Husband During Separation",
+    "description": "Non-consensual sexual act by husband when living separately.",
+    "punishment": "2–7 years."
+  }
+]
